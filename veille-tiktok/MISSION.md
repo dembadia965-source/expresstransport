@@ -53,6 +53,8 @@ Si une étape échoue (page non publiée, push refusé), continuer les autres et
     --jq '.items[] | "\(.stargazers_count)★ \(.full_name) | \(.created_at[:10]) | \(.license.spdx_id // "none") | \(.description // "" | .[0:160])"'
   ```
   Mots-clés à faire tourner : `blender`, `video generation`, `text-to-speech`, `remotion`, `3d animation`, `tiktok`, `shorts video`, `minecraft animation`, `gaussian splatting blender`, `motion capture`, `manim`, `three.js`.
+
+  **Sécurité des dépôts** (ajusté le 2026-11-29). Avant de recommander un dépôt, estimer l'âge du compte par recherche (`search/users` avec `created:<DATE` ou `created:>=DATE`, la lecture directe des profils étant refusée) et compter ses dépôts (`search/repositories` avec `user:NOM`) ; ne jamais prendre les étoiles comme preuve de fiabilité. Signaler au jour le jour seulement les nouvelles familles de faux dépôts qui visent les outils de Demba ; donner les compteurs chiffrés (« pro-win », « for Windows 10/11 », etc.) une fois par semaine, dans le bilan du dimanche, car ils varient selon l'index de recherche.
 - **Éditeurs IA** : Anthropic (Claude, Claude Code), OpenAI, Google (Veo, Gemini), Kuaishou (Kling), ByteDance (Seedance, CapCut, Dreamina), Runway, Luma, Pika, Alibaba (Wan), Tencent (Hunyuan), Lightricks (LTX), Microsoft (TRELLIS), ElevenLabs.
 - **Outils 3D, vidéo, animation, voix, automatisation** : Blender (versions, add-ons, MCP), Three.js, FFmpeg, moteurs de rendu, auto-rigging, génération 3D, motion design (Remotion, Manim), synthèse vocale (FR/DE), systèmes multi-agents.
 - **Calendrier** : événements des 3 semaines à venir (sorties de jeux, sport, ciel et espace, fêtes, Black Friday) qui créent des pics de recherche.

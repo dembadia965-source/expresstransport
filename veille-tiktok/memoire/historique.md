@@ -4,6 +4,29 @@ Mémoire de l'agent. Chaque exécution ajoute une entrée datée **en haut** de 
 
 ## Entrées
 
+### 2026-11-29 · rapport n°21 et bilan hebdomadaire n°3
+
+**Classement général à cette date** : inchangé depuis le 22 nov. (Vibe Knowledge 82, Noël mécanique 80, cybersécurité 78, vues éclatées 77, coulisses IA 77). Hors top 5 inchangé. Section F : plan de publication de la semaine 4 (30 nov.-6 déc.) : Cyber Monday (facultatif), chocolat (1er déc.), Sainte-Barbe (DE 2 déc., FR 3 déc.), saint Nicolas (FR 4 déc., DE 5 déc.), Noël mécanique ép. 3 boîte à musique (6 déc.).
+
+**Idées de vidéos proposées**
+
+- C1 « "Pièces TikTok gratuites" : voilà ce qui se passe vraiment quand tu cliques » (achat uniquement dans l'app ou sur tiktok.com) : cette semaine ou la suivante.
+- C2 « Pourquoi le papier cadeau se déchire droit dans un sens » (sens des fibres, sens machine) : 18-22 déc.
+- C3 « Cyber Monday a été inventé dans un communiqué de presse » (Shop.org, 28 nov. 2005 ; NYT du 19 nov. 2005 avant ; Black Monday et Blue Monday écartés) : 30 nov. ou Cyber Monday 2027 (29 nov.).
+
+**Outils et techniques repérés**
+
+- *blender-code-dioramas* (JiaYang-BUAA, MIT, auteur ancien : 16 dioramas procéduraux en Python, Blender 5.2), *mesh-repair-mcp* (alphadl, MIT, auteur ancien), *celshorts* (BaselAshraf81, MIT, auteur ancien).
+- Sécurité : les 430 « …-pro-patcher-installer » supprimés (430 → 0) ; nouveaux faux Veed AI Pro, Opus Clip Pro 2026, Maxon Redshift 2026, exporteur de rig Roblox, « TikTok Coins Tool » (25 dépôts « TikTok Coins » depuis le 1er nov.) ; « pro-win » 253 ; « for Windows 10/11 » 666 (compteur instable).
+- Suivi : *rea-video* 14 278★, *claude-animated-shorts* 5 445★, *vibe-knowledge-film* 1 661★, *cinematic-skill* 1 132★, *vibe-knowledge* 861★, *blueprint* 173★, *claude-copy-style* 83★, *VibeVideoAgent* 17★, *riffsheet* 7★.
+- Écartés : faux outils de créateur du 28 nov., *manifest* (compte de nov.), skill de collage avec voix de navigateur non officielle.
+
+**Faits notés** : Cyber Monday 30 nov. (fin de la campagne TikTok Shop) ; Verbraucherzentrale Niedersachsen (16 nov.) : Fakeshop-Finder gratuit, rétractation de 14 jours ; phishing colis (Hermes) après le BF/CM. Résultats TikTok Shop 2026 non publiés (2025 : publiés le 3 déc.). Aucune annonce TikTok officielle les 27-28 nov.
+
+**Bilan hebdomadaire n°3** : classement figé depuis 8 jours faute de statistiques ; tendances confirmées : industrialisation des faux dépôts, vidéo par agent en forte croissance (relecture automatique, analyse de style), meilleurs modèles vidéo payants, durcissement de la monétisation (YouTube Shorts 2027), Noël dès le 1er nov. Outils à adopter : DLSS + dlssr, analyse locale de ses vidéos, VibeVideoAgent après lecture, minecraft-style-video, même moteur Vibe Knowledge. Ajustements : compteurs de faux dépôts seulement le dimanche (nouvelles familles signalées au jour le jour) ; âge des comptes GitHub estimé par recherche.
+
+**Sources inaccessibles** : TikTok, blender.org, Reddit, Tryvolume, 36Kr (lecture directe bloquée).
+
 ### 2026-11-28 · rapport n°20
 
 **Classement général à cette date** : inchangé (Vibe Knowledge 82, Noël mécanique 80, cybersécurité 78, vues éclatées 77, coulisses IA 77). Opportunité n°1 du jour (section F) : Sainte-Barbe (Vibe Knowledge), par priorité calendaire. Aucune nouvelle entrée.
