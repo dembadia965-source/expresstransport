@@ -4,6 +4,30 @@ Mémoire de l'agent. Chaque exécution ajoute une entrée datée **en haut** de 
 
 ## Entrées
 
+### 2026-12-01 · rapport n°22
+
+**Incident** : le déclenchement du 30 novembre n'a été livré que le 1er décembre au matin, avec celui du jour ; pas de rapport daté du 30 novembre, le rapport n°22 couvre les deux jours.
+
+**Classement général à cette date** : inchangé (Vibe Knowledge 82, Noël mécanique 80, cybersécurité 78, vues éclatées 77, coulisses IA 77). Opportunité n°1 du jour (section F) : Fête des Lumières de Lyon (Vibe Knowledge), publication le 5 déc. Plan de la semaine 4 maintenu.
+
+**Idées de vidéos proposées**
+
+- C1 « Le robot de l'atelier apprend à danser (c'est moi qui bouge) » (capture de mouvement par webcam, épisode 2 de la série du robot) : mi-décembre.
+- C2 « Pourquoi Lyon allume des bougies aux fenêtres le 8 décembre » (statue de Fourvière, inauguration prévue le 8 sept. 1852, crue de la Saône, report au 8 déc. ; festival depuis 1999 ; 5-8 déc. 2026 ; thèse concurrente du vœu de 1643) : 5 déc.
+- C3 « Ces fougères de glace sur la vitre ne sont pas des plantes » (Eisblumen ; dépôt de vapeur, nucléation sur défauts, croissance dendritique ; double vitrage) : au premier matin de gel.
+
+**Outils et techniques repérés**
+
+- LTX-2.5 (Lightricks, 11 août 2026, rattrapage) : 22 Md de paramètres, vidéo et son, poids sur Hugging Face, ComfyUI ; licence LTX-2.x Community gratuite sous 10 M$ de CA ; mémoire vidéo 16 Go (12 Go compressé, 32 Go FP8 selon Lightricks), chiffres divergents.
+- *PIX-3D-Tracking-Realtime* (Gowtham1745, MIT, auteur ancien) : capture de mouvement par webcam (MediaPipe) dans Blender.
+- *make-the-film* (JamesDimachkie, Apache-2.0, 119★ en 2 jours, compte de 2026), *agent-video-editor* (rahadexe, MIT), *deaddrop-studio* (Noamgozlan, MIT, documentaires d'histoire avec cartes et 3D), *claude-code-wrapped* (MPMyburgh, MIT).
+- Sécurité : faux add-ons Blender revenus le 30 nov. sous de nouveaux noms (« -studio », « -cad-win64 », « -pro-x64 », fausse licence MIT ; Boxcutter, Zen UV, Botaniq, FLIP Fluids, Sanctus, EmberGen, E-Cycles, K-Cycles, MeshMachine, Blender Pro).
+- Écartés : faux add-ons renommés, analyse de la voix d'un concurrent, skills de téléchargement de vidéos.
+
+**Faits notés** : Spotify Wrapped attendu le 2 déc. (non confirmé) ; Year on TikTok publié le 6 déc. en 2021-2023. TikTok Shop : campagne BFCM terminée le 30 nov., résultats officiels non publiés (outils tiers seulement). Minecraft : date toujours non confirmée (estimations 13-20 déc.). TikTok Awards Asie du Sud-Est le 30 nov. (sans effet pour FR/DE).
+
+**Sources inaccessibles** : TikTok, blender.org, Reddit, Tryvolume, 36Kr (lecture directe bloquée).
+
 ### 2026-11-29 · rapport n°21 et bilan hebdomadaire n°3
 
 **Classement général à cette date** : inchangé depuis le 22 nov. (Vibe Knowledge 82, Noël mécanique 80, cybersécurité 78, vues éclatées 77, coulisses IA 77). Hors top 5 inchangé. Section F : plan de publication de la semaine 4 (30 nov.-6 déc.) : Cyber Monday (facultatif), chocolat (1er déc.), Sainte-Barbe (DE 2 déc., FR 3 déc.), saint Nicolas (FR 4 déc., DE 5 déc.), Noël mécanique ép. 3 boîte à musique (6 déc.).
