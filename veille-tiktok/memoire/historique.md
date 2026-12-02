@@ -4,6 +4,26 @@ Mémoire de l'agent. Chaque exécution ajoute une entrée datée **en haut** de 
 
 ## Entrées
 
+### 2026-12-02 · rapport n°23
+
+**Classement général à cette date** : inchangé (Vibe Knowledge 82, Noël mécanique 80, cybersécurité 78, vues éclatées 77, coulisses IA 77). Opportunité n°1 du jour (section F) : prix Nobel (Vibe Knowledge), publication le 9 ou 10 déc. Signal à suivre : concurrence accrue sur les vidéos 3D explicatives par agent (pas d'effet sur les notes faute de mesure). Section A limitée à 4 informations (journée calme).
+
+**Idées de vidéos proposées**
+
+- C1 « La nécrologie qui aurait créé les prix Nobel… personne ne l'a jamais retrouvée » (Ludvig mort à Cannes en 1888, « marchand de mort » sans source originale, testament 27 nov. 1895, mort 10 déc. 1896, 1re remise 1901) : 9-10 déc.
+- C2 « Pourquoi la neige d'une boule à neige tombe si lentement » (viscosité de la glycérine, écart de densité, flocons plats ; Noël mécanique) : mi-décembre.
+- C3 « Toutes les stalactites de glace ont des vagues de 1 cm, et personne ne sait pourquoi » (Chen et Morris, Toronto, 2013 ; impuretés ioniques ; mécanisme non résolu ; lien avec les glaçons du drop Minecraft) : au drop d'hiver ou au premier gel.
+
+**Outils et techniques repérés**
+
+- *explainer-studio* (kma300, MIT, auteur ancien) : méthode et vérifications pour vidéos 3D explicatives verticales avec Claude Code ; *make-the-film* 119 → 255★ ; *3b1b_viewer* (MIT) ; packs de styles de film en code (codefilm-studio, licence non précisée).
+- Écartés : skill d'imitation du style d'une chaîne précise (style-short), dépôts « TikTok gift coin », packs sans licence.
+- Suivi : *claude-copy-style* 111★, *make-the-film* 255★, *VibeVideoAgent* 20★.
+
+**Faits notés** : AI Act article 50 : signalement des hypertrucages par les diffuseurs depuis le 2 août 2026 ; marquage lisible par machine des générateurs déjà sur le marché obligatoire à partir du 2 déc. 2026 (fin du délai de grâce, Digital Omnibus) ; obligation allégée pour les œuvres manifestement artistiques. YouTube (Made on YouTube, sept. 2026, rattrapage) : séries de Shorts en épisodes et saisons, Ask Studio, test de trois montages de Shorts en 2027. Prix Nobel le 10 déc. Spotify Wrapped et résultats TikTok Shop toujours non confirmés.
+
+**Sources inaccessibles** : TikTok, blender.org, Reddit, Tryvolume, 36Kr (lecture directe bloquée) ; README de make-the-film non lisible via l'API (dépôt hors périmètre de la session).
+
 ### 2026-12-01 · rapport n°22
 
 **Incident** : le déclenchement du 30 novembre n'a été livré que le 1er décembre au matin, avec celui du jour ; pas de rapport daté du 30 novembre, le rapport n°22 couvre les deux jours.
